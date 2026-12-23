@@ -1,0 +1,12 @@
+# Entorno virtual
+.venv/
+
+# Credenciales privadas
+.env
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+
+# Archivos de pruebas
+.pytest_cache/
