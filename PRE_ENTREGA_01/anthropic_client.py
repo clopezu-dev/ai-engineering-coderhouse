@@ -127,9 +127,4 @@ class AnthropicClient(BaseLLMClient):
             ) from error
 
 
-        if system:
-            kwargs["system"] = system
-
-        async with self.client.messages.stream(**kwargs) as response:
-            async for token in response.text_stream:
-                yield token
+      
